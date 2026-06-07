@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PathOfChoice</string>
+    <string name="etTitle">PathOfChoice</string>
+    <string name="exit_dialog_title">Exit Game</string>
+    <string name="exit_dialog_message">Are you sure you want to exit?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="no_character_title">No Character Found</string>
+    <string name="no_character_message">You haven\'t created a character yet. Please start a New Game to create one.</string>
+    <string name="ok">OK</string>
+    <string name="load_file_title">Load Character</string>
+    <string name="delete_confirm_title">Delete Character</string>
+    <string name="delete_confirm_message">Are you sure you want to delete this character? This action cannot be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_saves">No saved characters found.</string>
+    <string name="character_creation_title">Create Character</string>
+    <string name="gender_prompt">Select Gender:</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="name_hint">Character Name (max 20)</string>
+    <string name="create_button">Begin Journey</string>
+    <string name="error_empty_name">Please enter a name.</string>
+    <string name="class_prompt">Select Class:</string>
+    <string name="warrior">Warrior</string>
+    <string name="mage">Mage</string>
+    <string name="rogue">Rogue</string>
+    <string name="character_display_format">%1$s (%2$s)</string>
+    <string name="default_player_name">Player</string>
+    <string name="level_format">Lv. %1$d</string>
+    <string name="attack">Attack</string>
+    <string name="skills">Skills</string>
+    <string name="defend">Defend</string>
+    <string name="item">Item</string>
+    <string name="escape">Escape</string>
+    <string name="enemy_defeated">Enemy Defeated!</string>
+    <string name="gold_reward_message">You found %1$d gold!</string>
+    <string name="xp_reward_message">You earned %1$d XP!</string>
+    <string name="level_up_title">Level Up!</string>
+    <string name="level_up_message">You have reached Level %1$d!</string>
+    <string name="escape_success">Successfully escaped!</string>
+    <string name="escape_failed">Failed to escape!</string>
+    <string name="tutorial_title">Welcome to PathOfChoice!</string>
+    <string name="tutorial_intro">This is a turn-based combat screen. Let\'s learn the basics.</string>
+    <string name="tutorial_attack">ATTACK: Deals damage to the enemy. Most of the time, this is how you win.</string>
+    <string name="tutorial_defend">DEFEND: Reduces damage taken by 50% for one turn. Use it when health is low!</string>
+    <string name="tutorial_item">ITEM: Opens your inventory to use potions or power-ups.</string>
+    <string name="tutorial_escape">ESCAPE: Try to run away from the fight. It has a 50% success rate!</string>
+    <string name="tutorial_finish">Now, defeat this enemy to begin your journey!</string>
+
+    <string name="btn_start">Start</string>
+    <string name="btn_new_game">New Game</string>
+    <string name="btn_load_file">Load File</string>
+
+    <!-- Karma Levels -->
+    <string name="karma_good">Paragon</string>
+    <string name="karma_neutral">Wanderer</string>
+    <string name="karma_bad">Renegade</string>
+
+    <!-- Village strings -->
+    <string name="village_title">Village of Beginnings</string>
+    <string name="btn_explore">Explore (Combat)</string>
+    <string name="btn_shop">Visit Shop</string>
+    <string name="btn_home">Rest at Home</string>
+    <string name="btn_stats">Character Stats</string>
+    <string name="stat_points_available">Available Points: %1$d</string>
+    <string name="stat_strength">Strength: %1$d</string>
+    <string name="stat_magic">Magic: %1$d</string>
+    <string name="stat_vitality">Vitality: %1$d</string>
+    <string name="stat_agility">Agility: %1$d</string>
+    <string name="upgrade">Upgrade</string>
+    <string name="welcome_back">Welcome back, %1$s!</string>
+    
+    <!-- Quest System Strings -->
+    <string name="quest_title_tutorial">First Steps</string>
+    <string name="quest_desc_tutorial">Prove your strength in the Training Hall.</string>
+    <string name="quest_obj_tutorial">Defeat the Training Dummy.</string>
+    <string name="quest_title_woods">Whispering Woods Cleansing</string>
+    <string name="quest_desc_woods">Monsters are running wild in the Whispering Woods. Cleanse the area of all forest beasts.</string>
+    <string name="quest_obj_woods">Defeat all Woods enemies (Forest Wolf, Angry Bee &amp; Elites).</string>
+    <string name="quest_title_desert">Scorched Sands Patrol</string>
+    <string name="quest_desc_desert">Vicious serpents and outlaws control the Scorched Sands. Put an end to their threat.</string>
+    <string name="quest_obj_desert">Defeat all Desert enemies (Sand Serpent, Cactus Thug &amp; Elites).</string>
+    <string name="quest_title_cave">Glittering Abyss</string>
+    <string name="quest_desc_cave">Deep inside the Crystal Caves, ancient stone constructs have awakened.</string>
+    <string name="quest_obj_cave">Defeat all Cave enemies (Shadow Bat, Stone Golem &amp; Elites).</string>
+    <string name="quest_title_citadel">Dark Citadel Minions</string>
+    <string name="quest_desc_citadel">The Dark Citadel gates are breached! Eradicate the dark army before confronting the Abyssal Lord.</string>
+    <string name="quest_obj_citadel">Defeat all Citadel enemies (Abyssal Knight, Wraith &amp; Elites).</string>
+    <string name="quest_title_boss">The Abyssal Lord</string>
+    <string name="quest_desc_boss">Confront the final mastermind in the depths of the Dark Citadel.</string>
+    <string name="quest_obj_boss">Defeat the final boss Abyssal Overlord in the Citadel depths.</string>
+    <string name="quest_title_gear_up">Gear Up!</string>
+    <string name="quest_desc_gear_up">Your starter gear won\'t last long. Purchase your class\'s full Tier 1 armor set and weapon from the shop.</string>
+    <string name="quest_obj_gear_up">Own a full class Tier 1 set (Helmet, Chest, Pants, Boots, Weapon).</string>
+    <string name="quest_completed_toast">Quest Completed: %1$s!</string>
+    <string name="quest_unlocked_toast">New Quest Unlocked: %1$s!</string>
+    <string name="quest_log_btn">Quest Log</string>
+    <string name="quest_log_title">Quest Log</string>
+    <string name="quest_active_label">Active Quests</string>
+    <string name="quest_completed_label">Completed Quests</string>
+    <string name="quest_reward_label">Rewards:</string>
+    <string name="quest_no_active">No active storyline quests. Accept the next quest below!</string>
+    <string name="quest_accept_btn">Accept Quest</string>
+    <string name="quest_obj_progress_format">Defeated: %1$s</string>
+
+    <!-- Shop Strings -->
+    <string name="shop_title">Village Shop</string>
+    <string name="tab_items">Items</string>
+    <string name="tab_armor">Armor</string>
+    <string name="tab_weapons">Weapons</string>
+    <string name="buy">Buy</string>
+    <string name="gold_format">Gold: %1$d</string>
+    <string name="gold_price_format">%1$d Gold</string>
+    <string name="item_hp_potion">HP Potion</string>
+    <string name="item_hp_potion_desc">Restores health.</string>
+    <string name="item_mana_potion">Mana Potion</string>
+    <string name="item_mana_potion_desc">Restores mana.</string>
+    <string name="item_smoke_bomb">Smoke Bomb Potion</string>
+    <string name="item_smoke_bomb_desc">Guarantees escape from combat.</string>
+    <string name="item_strength_potion">Strength Potion</string>
+    <string name="item_strength_potion_desc">Increases physical damage.</string>
+    <string name="item_magic_potion">Magic Potion</string>
+    <string name="item_magic_potion_desc">Increases magic damage.</string>
+
+    <!-- Home Strings -->
+    <string name="home_title">Your Dorm</string>
+    <string name="btn_chest">Open Chest</string>
+    <string name="btn_wardrobe">Open Wardrobe</string>
+    <string name="btn_back_village">Back to Village</string>
+
+    <!-- Chest Strings -->
+    <string name="chest_title">Storage Chest</string>
+    <string name="player_inventory_label">My Inventory</string>
+    <string name="chest_inventory_label">Chest Storage</string>
+    <string name="move_to_chest">Store</string>
+    <string name="move_to_inventory">Take</string>
+
+    <!-- Wardrobe Strings -->
+    <string name="wardrobe_title">Wardrobe</string>
+    <string name="slot_weapon">Weapon: %1$s</string>
+    <string name="slot_helmet">Helmet: %1$s</string>
+    <string name="slot_chestplate">Chest: %1$s</string>
+    <string name="slot_pants">Pants: %1$s</string>
+    <string name="slot_boots">Boots: %1$s</string>
+    <string name="none_equipped">Empty</string>
+    <string name="equip">Equip</string>
+    <string name="unequip">Unequip</string>
+    <string name="stats_summary">STR: %1$d | MAG: %2$d | VIT: %3$d | AGI: %4$d</string>
+    <string name="bar_format">%1$d/%2$d</string>
+
+    <!-- World Map Strings -->
+    <string name="world_map_title">World Map</string>
+    <string name="level_required">Required Level: %1$d</string>
+    <string name="region_locked">This region is too dangerous for you!</string>
+
+    <!-- Consumables and items details -->
+    <string name="item_hp_potion_1_desc">Restores 50 HP.</string>
+    <string name="item_mana_potion_1_desc">Restores 25 Mana.</string>
+    <string name="item_smoke_bomb_1_desc">Guarantees escape.</string>
+    <string name="item_strength_potion_1_desc">+5 STR for this fight.</string>
+    <string name="item_magic_potion_1_desc">+5 MAG for this fight.</string>
+    <string name="item_hp_potion_2">Greater HP Potion</string>
+    <string name="item_hp_potion_2_desc">Restores 150 HP.</string>
+    <string name="item_mana_potion_2">Greater Mana Potion</string>
+    <string name="item_mana_potion_2_desc">Restores 75 Mana.</string>
+    <string name="item_smoke_bomb_2">Ninja Smoke Bomb</string>
+    <string name="item_smoke_bomb_2_desc">Guarantees escape.</string>
+    <string name="item_strength_potion_2">Greater Strength Potion</string>
+    <string name="item_strength_potion_2_desc">+15 STR for this fight.</string>
+    <string name="item_magic_potion_2">Greater Magic Potion</string>
+    <string name="item_magic_potion_2_desc">+15 MAG for this fight.</string>
+
+    <!-- Warrior Equipment -->
+    <string name="item_war_helmet_1">Iron Helmet</string>
+    <string name="item_war_helmet_1_desc">Solid iron protection.</string>
+    <string name="item_war_chest_1">Iron Chestplate</string>
+    <string name="item_war_chest_1_desc">Heavy plate armor.</string>
+    <string name="item_war_pants_1">Iron Leggings</string>
+    <string name="item_war_pants_1_desc">Reinforced leggings.</string>
+    <string name="item_war_boots_1">Iron Boots</string>
+    <string name="item_war_boots_1_desc">Sturdy metal boots.</string>
+    <string name="item_war_sword_1">Iron Sword</string>
+    <string name="item_war_sword_1_desc">A sharp steel blade.</string>
+    <string name="item_war_helmet_2">Steel Greathelm</string>
+    <string name="item_war_helmet_2_desc">Tougher steel alloy.</string>
+    <string name="item_war_chest_2">Steel Plate</string>
+    <string name="item_war_chest_2_desc">Masterfully crafted plate.</string>
+    <string name="item_war_pants_2">Steel Greaves</string>
+    <string name="item_war_pants_2_desc">Heavy protection for legs.</string>
+    <string name="item_war_boots_2">Steel Sabatons</string>
+    <string name="item_war_boots_2_desc">Unyielding metal footwear.</string>
+    <string name="item_war_sword_2">Steel Claymore</string>
+    <string name="item_war_sword_2_desc">A heavy two-handed sword.</string>
+
+    <!-- Mage Equipment -->
+    <string name="item_mag_hat_1">Wizard Hat</string>
+    <string name="item_mag_hat_1_desc">Infused with arcane energy.</string>
+    <string name="item_mag_robe_1">Mage Robe</string>
+    <string name="item_mag_robe_1_desc">Flowing robes for spellcasting.</string>
+    <string name="item_mag_pants_1">Mage Pants</string>
+    <string name="item_mag_pants_1_desc">Comfortable silk pants.</string>
+    <string name="item_mag_sandals_1">Enchanted Sandals</string>
+    <string name="item_mag_sandals_1_desc">Lightweight and magical.</string>
+    <string name="item_mag_staff_1">Apprentice Staff</string>
+    <string name="item_mag_staff_1_desc">Channels magical power.</string>
+    <string name="item_mag_hat_2">Sorcerer Crown</string>
+    <string name="item_mag_hat_2_desc">Focuses internal mana.</string>
+    <string name="item_mag_robe_2">Mystic Garb</string>
+    <string name="item_mag_robe_2_desc">Woven from liquid mana.</string>
+    <string name="item_mag_pants_2">Mystic Kilt</string>
+    <string name="item_mag_pants_2_desc">Protective and arcane.</string>
+    <string name="item_mag_sandals_2">Astral Walkers</string>
+    <string name="item_mag_sandals_2_desc">Walk between dimensions.</string>
+    <string name="item_mag_staff_2">Sage Scepter</string>
+    <string name="item_mag_staff_2_desc">A crystal-tipped powerhouse.</string>
+
+    <!-- Rogue Equipment -->
+    <string name="item_rog_hood_1">Leather Hood</string>
+    <string name="item_rog_hood_1_desc">Hidden in the shadows.</string>
+    <string name="item_rog_tunic_1">Leather Tunic</string>
+    <string name="item_rog_tunic_1_desc">Flexible and quiet armor.</string>
+    <string name="item_rog_leggings_1">Leather Leggings</string>
+    <string name="item_rog_leggings_1_desc">Designed for quick movement.</string>
+    <string name="item_rog_boots_1">Leather Boots</string>
+    <string name="item_rog_boots_1_desc">Perfect for sneaking.</string>
+    <string name="item_rog_daggers_1">Rusty Daggers</string>
+    <string name="item_rog_daggers_1_desc">Pair of quick blades.</string>
+    <string name="item_rog_hood_2">Assassins Mask</string>
+    <string name="item_rog_hood_2_desc">Fear is your weapon.</string>
+    <string name="item_rog_tunic_2">Nightshade Armor</string>
+    <string name="item_rog_tunic_2_desc">Coated in dark venom.</string>
+    <string name="item_rog_leggings_2">Shadow Strides</string>
+    <string name="item_rog_leggings_2_desc">Moves with the wind.</string>
+    <string name="item_rog_boots_2">Silent Treads</string>
+    <string name="item_rog_boots_2_desc">Not a single sound.</string>
+    <string name="item_rog_daggers_2">Obsidian Blades</string>
+    <string name="item_rog_daggers_2_desc">Sharper than any metal.</string>
+
+    <!-- Regions -->
+    <string name="region_woods_name">Whispering Woods</string>
+    <string name="region_woods_desc">A dense forest filled with mysterious creatures.</string>
+    <string name="region_caves_name">Crystal Caves</string>
+    <string name="region_caves_desc">Dark tunnels glittering with dangerous magic.</string>
+    <string name="region_desert_name">Scorched Sands</string>
+    <string name="region_desert_desc">A burning wasteland where only the strong survive.</string>
+    <string name="region_citadel_name">Shadow Citadel</string>
+    <string name="region_citadel_desc">The heart of darkness. Turn back now.</string>
+
+    <!-- Enemy Names -->
+    <string name="enemy_forest_wolf">Forest Wolf</string>
+    <string name="enemy_angry_bee">Angry Bee</string>
+    <string name="enemy_shadow_bat">Shadow Bat</string>
+    <string name="enemy_stone_golem">Stone Golem</string>
+    <string name="enemy_cactus_thug">Cactus Thug</string>
+    <string name="enemy_sand_serpent">Sand Serpent</string>
+    <string name="enemy_abyssal_knight">Abyssal Knight</string>
+    <string name="enemy_abyssal_overlord">Abyssal Overlord</string>
+    <string name="enemy_wraith">Wraith</string>
+    <string name="enemy_training_dummy">Training Dummy</string>
+
+    <!-- Enemy Skills -->
+    <string name="skill_quick_bite">Quick Bite</string>
+    <string name="skill_howl_attack">Howl Attack</string>
+    <string name="skill_sting">Sting</string>
+    <string name="skill_buzz">Buzz</string>
+    <string name="skill_life_drain">Life Drain</string>
+    <string name="skill_sonic_screech">Sonic Screech</string>
+    <string name="skill_earthquake">Earthquake</string>
+    <string name="skill_rock_throw">Rock Throw</string>
+    <string name="skill_venom_spit">Venom Spit</string>
+    <string name="skill_sand_wrap">Sand Wrap</string>
+    <string name="skill_needle_storm">Needle Storm</string>
+    <string name="skill_prickly_punch">Prickly Punch</string>
+    <string name="skill_chaos_blade">Chaos Blade</string>
+    <string name="skill_soul_crush">Soul Crush</string>
+    <string name="skill_ghostly_wail">Ghostly Wail</string>
+    <string name="skill_ethereal_grasp">Ethereal Grasp</string>
+    <string name="skill_nudge">Nudge</string>
+    <string name="skill_wobble">Wobble</string>
+
+    <!-- Combat Logs and Prompts -->
+    <string name="combat_inventory_empty">Your inventory is empty!</string>
+    <string name="combat_inventory_title">Inventory</string>
+    <string name="combat_close">Close</string>
+    <string name="combat_used_hp_potion">Used %1$s! Restored %2$d HP.</string>
+    <string name="combat_used_mana_potion">Used %1$s! Restored %2$d MP.</string>
+    <string name="combat_used_strength_potion">Used %1$s! Strength increased by %2$d for this fight.</string>
+    <string name="combat_used_magic_potion">Used %1$s! Magic increased by %2$d for this fight.</string>
+    <string name="combat_used_escape_potion">Used %1$s! Escaped battle!</string>
+    <string name="combat_item_cannot_use">This item cannot be used in combat.</string>
+    <string name="combat_skill_cooldown">%1$s (CD: %2$d)</string>
+    <string name="combat_skill_mana_cost">%1$s (%2$d MP)</string>
+    <string name="combat_skill_cooldown_error">Skill on cooldown! Wait %1$d more turns.</string>
+    <string name="combat_no_mana">Not enough mana!</string>
+    <string name="combat_mana_echo">Mana Echo! No mana consumed.</string>
+    <string name="combat_enemy_reduced_damage">%1$s\'s defense reduced damage!</string>
+    <string name="combat_player_reduced_damage">Your defense reduced damage!</string>
+    <string name="combat_use_skill_damage">You used %1$s for %2$d damage!</string>
+    <string name="combat_use_skill_heal">You used %1$s and healed for %2$d HP!</string>
+    <string name="combat_use_skill_defend">You used %1$s and boosted your defense!</string>
+    <string name="combat_set_bonus_warrior">Warrior Set Bonus: Heavy Defense &amp; Power!</string>
+    <string name="combat_set_bonus_mage">Mage Set Bonus: Arcane Power &amp; Mana Echo!</string>
+    <string name="combat_set_bonus_rogue">Rogue Set Bonus: Swiftness &amp; Master Infiltrator!</string>
+    <string name="combat_elite_prefix">[ELITE] %1$s</string>
+    <string name="combat_elite_appeared">AN ELITE MONSTER APPEARED!</string>
+    <string name="combat_wild_appeared">A wild %1$s appears!</string>
+    <string name="combat_enemy_heals">%1$s heals for %2$d HP!</string>
+    <string name="combat_player_evasion">Evasion! You dodged the attack!</string>
+    <string name="combat_player_take_stance">You take a defensive stance!</string>
+    <string name="combat_enemy_attacks">%1$s attacks you for %2$d damage!</string>
+    <string name="combat_enemy_use_skill">%1$s uses %2$s for %3$d damage!</string>
+    <string name="combat_enemy_take_stance">%1$s takes a defensive stance!</string>
+    <string name="combat_player_dealt_damage">You dealt %1$d damage!</string>
+    <string name="combat_player_defeated">You have been defeated...</string>
+
+    <string name="choice_legacy_path_title">Legacy Path Selection</string>
+    <string name="choice_legacy_path_desc">You have returned from your training. Choose the path your character has taken.</string>
+    <string name="choice_paragon">Paragon (Good)</string>
+    <string name="choice_paragon_chosen">Path of the Paragon chosen.</string>
+    <string name="choice_wanderer">Wanderer (Neutral)</string>
+    <string name="choice_wanderer_chosen">Path of the Wanderer chosen.</string>
+    <string name="choice_renegade">Renegade (Bad)</string>
+    <string name="choice_renegade_chosen">Path of the Renegade chosen.</string>
+
+    <string name="choice_final_dummy_title">The Final Choice</string>
+    <string name="choice_final_dummy_desc">The Training Dummy is broken. What will you do with it?</string>
+    <string name="choice_mercy">Mercy (Good)</string>
+    <string name="choice_mercy_msg">You showed mercy. You are now a Paragon.</string>
+    <string name="choice_ignore">Ignore (Neutral)</string>
+    <string name="choice_ignore_msg">You moved on. You remain a Wanderer.</string>
+    <string name="choice_destroy">Destroy (Bad)</string>
+    <string name="choice_destroy_msg">You showed no mercy. You are now a Renegade.</string>
+
+    <!-- Character Creation, Load, and Stats -->
+    <string name="cc_error_select_gender">Please select a gender</string>
+    <string name="cc_msg_created">Character Created: %1$s the %2$s</string>
+    <string name="lf_loaded">Loaded: %1$s</string>
+    <string name="lf_deleted">Deleted: %1$s</string>
+    <string name="label_weapon">WEAPON</string>
+    <string name="label_helmet">HELMET</string>
+    <string name="label_chestplate">CHESTPLATE</string>
+    <string name="label_pants">PANTS</string>
+    <string name="label_boots">BOOTS</string>
+    <string name="wardrobe_weapons">Available Weapons</string>
+    <string name="wardrobe_helmets">Available Helmets</string>
+    <string name="wardrobe_chestplates">Available Chestplates</string>
+    <string name="wardrobe_pants">Available Pants</string>
+    <string name="wardrobe_boots">Available Boots</string>
+    <string name="no_gear_warning">No available gear in inventory.</string>
+    <string name="wardrobe_all_gear">Available Gear</string>
+    <string name="wardrobe_equipped_msg">Equipped %1$s</string>
+    <string name="wardrobe_unequipped_msg">Item unequipped</string>
+    <string name="wardrobe_no_bonuses">No stat bonuses</string>
+    <string name="shop_bought_msg">Bought %1$s!</string>
+    <string name="shop_no_gold">Not enough gold!</string>
+    <string name="stats_str">STR</string>
+    <string name="stats_mag">MAG</string>
+    <string name="stats_vit">VIT</string>
+    <string name="stats_agi">AGI</string>
+    <string name="stats_level_title">Level %1$d</string>
+
+    <!-- World Map -->
+    <string name="world_map_locked_text">LOCKED (LV. %1$d)</string>
+    <string name="world_map_enter">ENTER</string>
+    <string name="enemies_encountered">ENEMIES ENCOUNTERED</string>
+    <string name="close_dialog">Close dialog</string>
+
+    <!-- Dev Menu -->
+    <string name="dev_menu_lvl_100">Set Level to 100</string>
+    <string name="dev_menu_lvl_20">Set Level to 20</string>
+    <string name="dev_menu_add_gold">Add 5000 Gold</string>
+    <string name="dev_menu_paragon">Set Karma: Paragon (+100)</string>
+    <string name="dev_menu_renegade">Set Karma: Renegade (-100)</string>
+    <string name="dev_menu_reset_tut">Reset Tutorial Status</string>
+    <string name="dev_menu_title">Developer Cheat Menu</string>
+    <string name="dev_menu_apply_success">Cheat applied successfully!</string>
+    <string name="dev_menu_tut_reset_success">Tutorial Reset!</string>
+
+    <string name="class_only_format"> (%1$s Only)</string>
+
+    <!-- Login Strings -->
+    <string name="login_welcome">Welcome Hero</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_btn">Login / Register</string>
+    <string name="login_error_invalid">Invalid email or password.</string>
+    <string name="login_success">Welcome back!</string>
+    <string name="login_google_error">Google Sign-In failed.</string>
+
+    <!-- Class Descriptions -->
+    <string name="class_desc_warrior">A master of close combat with high health.</string>
+    <string name="class_desc_mage">A powerful spellcaster with high magic.</string>
+    <string name="class_desc_rogue">A swift fighter with high agility.</string>
+
+    <!-- Class Skills -->
+    <string name="skill_power_strike">Power Strike</string>
+    <string name="skill_power_strike_desc">A heavy blow with your weapon.</string>
+    <string name="skill_shield_bash">Shield Bash</string>
+    <string name="skill_shield_bash_desc">Hit the enemy with your shield.</string>
+    <string name="skill_fireball">Fireball</string>
+    <string name="skill_fireball_desc">Shoot a ball of fire.</string>
+    <string name="skill_lesser_heal">Lesser Heal</string>
+    <string name="skill_lesser_heal_desc">Recover some health using magic.</string>
+    <string name="skill_backstab">Backstab</string>
+    <string name="skill_backstab_desc">A swift attack to a weak point.</string>
+    <string name="skill_quick_shot">Quick Shot</string>
+    <string name="skill_quick_shot_desc">Fast attack that uses agility.</string>
+
+    <!-- Combat/Login Extras -->
+    <string name="combat_double_hit">Double Hit! You strike twice!</string>
+    <string name="login_google_config_error">Google Sign-In is not configured correctly in Firebase.</string>
+    <string name="combat_citadel_fate_title">Fate of the Citadel</string>
+    <string name="combat_citadel_fate_desc">The Abyssal Overlord has fallen. The dark core of the Citadel lies exposed. What is your final choice?</string>
+    <string name="combat_purify_core">Purify Core</string>
+    <string name="combat_abandon_core">Abandon Core</string>
+    <string name="combat_claim_core">Claim Core</string>
+    <string name="combat_victory_concluded">Victory Concluded!</string>
+    <string name="combat_victory_summary">%1$s\n\nRewards gained: +%2$d Gold, +%3$d XP\nFinal Level: %4$d</string>
+    <string name="world_map_confront_boss">Confront Boss</string>
+    <string name="world_map_boss_req_lvl">Requires Level %1$d</string>
+    <string name="world_map_boss_req_quest">Requires Quest Completed</string>
+    <string name="world_map_boss_req_gear">Requires Full Tier 2 Gear Set</string>
+    <string name="world_map_boss_locked">Boss Locked</string>
+    <string name="world_map_boss_defeated">Boss Defeated</string>
+    <string name="quest_completed_title">Quest Completed!</string>
+    <string name="quest_rewards_summary">Rewards: %1$d Gold | %2$d XP</string>
+    <string name="quest_gear_up_completed_msg">You completed: Gear Up!\nRewards: +%1$d Gold, +%2$d XP</string>
+    <string name="quest_congratulations">Congratulations!</string>
+    <string name="quest_all_completed">You have completed all storyline quests!</string>
+    <string name="village_congrats_message">Thank you for playing Path of Choice!\n\nYou have completed the current storyline. Stay tuned for future content updates!</string>
+    <string name="village_end_paragon_1">Welcome back, Savior of the Realm! The dark shadow of the Citadel has vanished, replaced by radiant light.</string>
+    <string name="village_end_paragon_2">Your noble choice to purify the core will be remembered for generations. Peace has finally returned to our land.</string>
+    <string name="village_end_generic_last">You finished the current content of this game. I hope you enjoyed it!</string>
+    <string name="village_end_renegade_1">You... you have returned. We felt a tremor shake the earth from the Citadel.</string>
+    <string name="village_end_renegade_2">The Abyssal power did not fade... it merely changed hands. We pray your dark reign brings order, not ruin...</string>
+    <string name="village_end_wanderer_1">You have returned. The Citadel lies silent and abandoned now.</string>
+    <string name="village_end_wanderer_2">Leaving the core untouched was a pragmatic path. The threat is gone, and the future remains ours to shape.</string>
+    <string name="dialogue_elder">Village Elder</string>
+    <string name="dialogue_placeholder">The path of choice begins here...</string>
+    <string name="quest_first_steps_title">First Steps</string>
+    <string name="quest_first_steps_desc">Prove your strength in the Training Hall.</string>
+    <string name="quest_objectives_checklist">Objectives Checklist:</string>
+    <string name="quest_side_quest_label">Side Quest</string>
+    <string name="quest_none">None</string>
+    <string name="combat_decision_title">A Critical Decision</string>
+    <string name="combat_dummy_broken_desc">The Training Dummy lies broken. What will you do with it?</string>
+    <string name="combat_show_mercy">Show Mercy</string>
+    <string name="combat_walk_away">Walk Away</string>
+    <string name="combat_destroy">Destroy</string>
+    <string name="combat_finish_game">Finish Game</string>
+    <string name="combat_purify_msg">You purified the Core, bringing eternal light back to the realm! (+50 Karma)</string>
+    <string name="combat_abandon_msg">You walked away, leaving the Citadel to rot in oblivion. (0 Karma)</string>
+    <string name="combat_claim_msg">You claimed the Core\'s dark power, ascending as the new Lord of the Citadel! (-50 Karma)</string>
+    <string name="instructor">Instructor</string>
+    <string name="tutorial_intro_dialogue">Welcome to combat! I will guide you through your first steps. Slay the Training Dummy to proceed.</string>
+    <string name="tutorial_attack_dialogue">Use the [Attack] button to deal physical damage based on your Strength stat.</string>
+    <string name="tutorial_skills_dialogue">Use the [Skills] button to cast class-specific abilities. These require Mana.</string>
+    <string name="tutorial_defend_dialogue">The [Defend] button reduces the damage you take from the enemy\'s next strike.</string>
+    <string name="tutorial_item_dialogue">You can use [Item] to drink potions, and [Escape] to flee standard battles.</string>
+    <string name="tutorial_finish_dialogue">Now, show me what you can do! Slay this training dummy!</string>
+    <string name="combat_final_victory_line1">Ugh... Defeated? By a mortal? This cannot be...</string>
+    <string name="combat_final_victory_line2">It is over, Dark Knight. Your dark grip on this world ends today.</string>
+    <string name="combat_final_victory_line3">Hahaha... You think you have won? The Abyssal Core is unstable... Claim its power, or purify it. Choose your fate...</string>
+    <string name="buff_paragon_name">PARAGON</string>
+    <string name="buff_paragon_desc">Paragon Buff: +10% HP, +10% Damage Resistance, -5% Damage Dealt</string>
+    <string name="buff_paragon_tier2_desc">Paragon Buff (T2): +15% HP, +15% Damage Resistance, -10% Damage Dealt</string>
+    <string name="buff_renegade_name">RENEGADE</string>
+    <string name="buff_renegade_desc">Renegade Buff: +10% Damage Dealt, +10% Double Hit Chance, +5% Damage Taken</string>
+    <string name="buff_renegade_tier2_desc">Renegade Buff (T2): +15% Damage Dealt, +15% Double Hit Chance, +10% Damage Taken</string>
+    <string name="buff_war_set_name">WAR SET</string>
+    <string name="buff_war_set_desc">Warrior Set Bonus: +%1$d Strength, reduced damage taken when defending</string>
+    <string name="buff_mage_set_name">MAGE SET</string>
+    <string name="buff_mage_set_desc">Mage Set Bonus: +%1$d Magic, +%2$d%% chance to cast spell for free</string>
+    <string name="buff_rogue_set_name">ROGUE SET</string>
+    <string name="buff_rogue_set_desc">Rogue Set Bonus: +%1$d Agility, +%2$d%% dodge rate, +%3$d%% escape rate</string>
+    <string name="quest_awesome_btn">Awesome</string>
+    <string name="loading">LOADING...</string>
+</resources>

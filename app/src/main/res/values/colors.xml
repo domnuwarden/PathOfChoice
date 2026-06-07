@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="menu_background">#1A1A2E</color>
+    <color name="button_primary">#E94560</color>
+    <color name="button_secondary">#0F3460</color>
+    <color name="button_text">#FFFFFF</color>
+    <color name="title_gold">#F9D371</color>
+
+    <!-- Karma Colors -->
+    <color name="karma_paragon">#3ABEF9</color>
+    <color name="karma_wanderer">#FFFFFF</color>
+    <color name="karma_renegade">#FF4B91</color>
+
+    <!-- Character Creation Colors -->
+    <color name="crimson_primary">#D32F2F</color>
+    <color name="crimson_dark">#8E0000</color>
+    <color name="crimson_shadow">#4A0000</color>
+    <color name="transparent_shadow">#33000000</color>
+    <color name="black_shadow">#88000000</color>
+
+    <color name="text_label">#424242</color>
+    <color name="text_radio">#333333</color>
+    <color name="text_input">#212121</color>
+    <color name="text_button_brown">#3E2723</color>
+
+    <!-- Main Menu 3D Green Colors -->
+    <color name="menu_green_5">#001C0A</color>
+    <color name="menu_green_4">#003814</color>
+    <color name="menu_green_3">#00571F</color>
+    <color name="menu_green_1">#007A2B</color>
+    <color name="menu_green_2">#1AB04A</color>
+    <color name="menu_green_top">#44FF77</color>
+    <color name="menu_green_shadow">#001C0A</color>
+
+    <!-- Village 3D Green Colors -->
+    <color name="village_green_3">#0D3311</color>
+    <color name="village_green_2">#1B5E20</color>
+    <color name="village_green_top">#2E7D32</color>
+
+    <!-- Load Screen 3D Blue Colors -->
+    <color name="transparent_shadow_dark">#66000000</color>
+    <color name="load_blue_3">#010D1F</color>
+    <color name="load_blue_2">#041D3D</color>
+    <color name="load_blue_top">#0B3970</color>
+
+    <!-- UI Panel and Item Colors -->
+    <color name="item_card_bg">#FAF5EC</color>
+    <color name="item_desc_text">#593E00</color>
+
+    <!-- Gray colors for UI -->
+    <color name="gray_text">#757575</color>
+    <color name="dark_red">#B71C1C</color>
+    <color name="light_gray_bg">#FAFAFA</color>
+
+    <!-- Combat/Utility Colors -->
+    <color name="semi_transparent_black">#80000000</color>
+    <color name="red">#FF0000</color>
+    <color name="green">#00FF00</color>
+    <color name="blue">#0000FF</color>
+</resources>

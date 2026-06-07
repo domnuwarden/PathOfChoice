@@ -1,0 +1,128 @@
+Line 60:     private lateinit var overlayKarmaChoice: View
+Line 61:     private lateinit var tvKarmaChoiceTitle: TextView
+Line 62:     private lateinit var tvKarmaChoiceDesc: TextView
+Line 63:     private lateinit var btnKarmaParagon: Button
+Line 64:     private lateinit var btnKarmaNeutral: Button
+Line 65:     private lateinit var btnKarmaRenegade: Button
+Line 73:     private lateinit var llPlayerBuffs: LinearLayout
+Line 88:     private var playerKarma: Int = 0
+Line 99:     private var setBonusStr: Int = 0
+Line 100:     private var setBonusMag: Int = 0
+Line 101:     private var setBonusAgi: Int = 0
+Line 102:     private var setBonusDefMultiplier: Double = 0.5
+Line 103:     private var setBonusFreeManaChance: Double = 0.0
+Line 104:     private var setBonusEscapeChance: Double = 0.5
+Line 105:     private var setBonusEvasionChance: Double = 0.0
+Line 107:     private var buffStrength: Int = 0
+Line 108:     private var buffMagic: Int = 0
+Line 137:         llPlayerBuffs = findViewById(R.id.llPlayerBuffs)
+Line 140:         overlayKarmaChoice = findViewById(R.id.overlayKarmaChoice)
+Line 141:         tvKarmaChoiceTitle = findViewById(R.id.tvKarmaChoiceTitle)
+Line 142:         tvKarmaChoiceDesc = findViewById(R.id.tvKarmaChoiceDesc)
+Line 143:         btnKarmaParagon = findViewById(R.id.btnKarmaParagon)
+Line 144:         btnKarmaNeutral = findViewById(R.id.btnKarmaNeutral)
+Line 145:         btnKarmaRenegade = findViewById(R.id.btnKarmaRenegade)
+Line 230:         val success = Math.random() < setBonusEscapeChance
+Line 292:                     buffStrength += item.effectValue
+Line 295:                     buffMagic += item.effectValue
+Line 371:             (Math.random() < setBonusFreeManaChance)
+Line 386:         val basePower = if (skill.statType == StatType.STRENGTH) (statStrength + buffStrength + setBonusStr) else (statMagic + buffMagic + setBonusMag)
+Line 398:                 if (playerKarma >= 40) {
+Line 400:                 } else if (playerKarma <= -40) {
+Line 421:             EffectType.DEFENSE_BUFF -> {
+Line 446:         playerKarma = currentChar?.karma ?: 0
+Line 470:         setBonusStr = 0
+Line 471:         setBonusMag = 0
+Line 472:         setBonusAgi = 0
+Line 473:         setBonusDefMultiplier = 0.5
+Line 474:         setBonusFreeManaChance = 0.0
+Line 475:         setBonusEscapeChance = 0.5
+Line 476:         setBonusEvasionChance = 0.0
+Line 492:             var activeSetBonus: String? = null
+Line 498:                     activeSetBonus = setName
+Line 502:                             setBonusStr = tier * 5
+Line 503:                             setBonusDefMultiplier = 0.5 - (tier * 0.05)
+Line 506:                             setBonusMag = tier * 5
+Line 507:                             setBonusFreeManaChance = 0.5 + (tier * 0.05)
+Line 510:                             setBonusAgi = tier * 5
+Line 511:                             setBonusEscapeChance = 0.5 + (tier * 0.05)
+Line 512:                             setBonusEvasionChance = tier * 0.05
+Line 519:             maxPlayerHp = (baseMaxHp * if (playerKarma >= 40) 1.1 else 1.0).toInt()
+Line 526:             displayCombatBuffs(activeSetBonus)
+Line 657:             .setPositiveButton(R.string.choice_paragon) { _, _ ->
+Line 658:                 applyLegacyChoice(25, getString(R.string.choice_paragon_chosen))
+Line 663:             .setNegativeButton(R.string.choice_renegade) { _, _ ->
+Line 664:                 applyLegacyChoice(-25, getString(R.string.choice_renegade_chosen))
+Line 670:     private fun applyLegacyChoice(karmaChange: Int, message: String) {
+Line 673:             saveRepo.updateKarma(id, karmaChange, markChoiceMade = true)
+Line 676:         playerKarma += karmaChange
+Line 771:     private fun showTutorialKarmaChoice() {
+Line 774:         tvKarmaChoiceTitle.text = getString(R.string.choice_final_dummy_title)
+Line 775:         tvKarmaChoiceDesc.text = getString(R.string.choice_final_dummy_desc)
+Line 777:         btnKarmaParagon.text = getString(R.string.choice_mercy)
+Line 778:         btnKarmaParagon.setOnClickListener {
+Line 779:             overlayKarmaChoice.visibility = View.GONE
+Line 783:         btnKarmaNeutral.text = getString(R.string.choice_ignore)
+Line 784:         btnKarmaNeutral.setOnClickListener {
+Line 785:             overlayKarmaChoice.visibility = View.GONE
+Line 789:         btnKarmaRenegade.text = getString(R.string.choice_destroy)
+Line 790:         btnKarmaRenegade.setOnClickListener {
+Line 791:             overlayKarmaChoice.visibility = View.GONE
+Line 795:         overlayKarmaChoice.visibility = View.VISIBLE
+Line 812:             showFinalBossKarmaChoice()
+Line 817:     private fun showFinalBossKarmaChoice() {
+Line 820:         tvKarmaChoiceTitle.text = getString(R.string.combat_citadel_fate_title)
+Line 821:         tvKarmaChoiceDesc.text = getString(R.string.combat_citadel_fate_desc)
+Line 823:         btnKarmaParagon.text = getString(R.string.combat_purify_core)
+Line 824:         btnKarmaParagon.setOnClickListener {
+Line 825:             overlayKarmaChoice.visibility = View.GONE
+Line 829:         btnKarmaNeutral.text = getString(R.string.combat_abandon_core)
+Line 830:         btnKarmaNeutral.setOnClickListener {
+Line 831:             overlayKarmaChoice.visibility = View.GONE
+Line 835:         btnKarmaRenegade.text = getString(R.string.combat_claim_core)
+Line 836:         btnKarmaRenegade.setOnClickListener {
+Line 837:             overlayKarmaChoice.visibility = View.GONE
+Line 841:         overlayKarmaChoice.visibility = View.VISIBLE
+Line 844:     private fun finalizeFinalBossFight(karmaChange: Int, choiceMessage: String) {
+Line 880:                 karma = it.karma + karmaChange,
+Line 906:     private fun finalizeTutorial(karmaChange: Int, message: String) {
+Line 942:                     karma = it.karma + karmaChange,
+Line 979:         val karmaBonus = if (playerKarma < -20) 5 else 0
+Line 980:         var damage = 20 + karmaBonus + (statStrength + buffStrength + setBonusStr) / 2
+Line 988:         if (playerKarma >= 40) {
+Line 990:         } else if (playerKarma <= -40) {
+Line 1006:                 showTutorialKarmaChoice()
+Line 1085:             if (Math.random() < setBonusEvasionChance) {
+Line 1097:                 damageToPlayer = (damageToPlayer * setBonusDefMultiplier).toInt()
+Line 1103:                 playerKarma >= 40 -> 0.90
+Line 1104:                 playerKarma <= -40 -> 1.05
+Line 1225:     private fun displayCombatBuffs(activeSetBonus: String?) {
+Line 1226:         llPlayerBuffs.removeAllViews()
+Line 1228:         if (playerKarma >= 40) {
+Line 1229:             val badge = createBuffBadge(
+Line 1230:                 getString(R.string.buff_paragon_name),
+Line 1232:                 getString(R.string.buff_paragon_desc)
+Line 1234:             llPlayerBuffs.addView(badge)
+Line 1235:         } else if (playerKarma <= -40) {
+Line 1236:             val badge = createBuffBadge(
+Line 1237:                 getString(R.string.buff_renegade_name),
+Line 1239:                 getString(R.string.buff_renegade_desc)
+Line 1241:             llPlayerBuffs.addView(badge)
+Line 1244:         if (activeSetBonus != null) {
+Line 1245:             if (activeSetBonus.startsWith("warrior_")) {
+Line 1246:                 val badge = createBuffBadge(
+Line 1247:                     getString(R.string.buff_war_set_name),
+Line 1249:                     getString(R.string.buff_war_set_desc, setBonusStr)
+Line 1251:                 llPlayerBuffs.addView(badge)
+Line 1252:             } else if (activeSetBonus.startsWith("mage_")) {
+Line 1253:                 val badge = createBuffBadge(
+Line 1254:                     getString(R.string.buff_mage_set_name),
+Line 1256:                     getString(R.string.buff_mage_set_desc, setBonusMag, (setBonusFreeManaChance * 100).toInt())
+Line 1258:                 llPlayerBuffs.addView(badge)
+Line 1259:             } else if (activeSetBonus.startsWith("rogue_")) {
+Line 1260:                 val badge = createBuffBadge(
+Line 1261:                     getString(R.string.buff_rogue_set_name),
+Line 1263:                     getString(R.string.buff_rogue_set_desc, setBonusAgi, (setBonusEvasionChance * 100).toInt(), (setBonusEscapeChance * 100).toInt())
+Line 1265:                 llPlayerBuffs.addView(badge)
+Line 1269:         llPlayerBuffs.visibility = if (llPlayerBuffs.childCount > 0) android.view.View.VISIBLE else android.view.View.GONE
+Line 1272:     private fun createBuffBadge(text: String, bgColor: Int, description: String): TextView {

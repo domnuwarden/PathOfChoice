@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- PRESSED STATE -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <!-- 3D Bottom Edge -->
+            <item android:top="6dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#3A2700" /> <!-- Darker Bronze -->
+                    <corners android:radius="12dp" />
+                </shape>
+            </item>
+            
+            <!-- Button Face Pushed Down & Darker -->
+            <item android:top="4dp" android:bottom="2dp">
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#D4AC0D"
+                        android:centerColor="#B7950B"
+                        android:endColor="#9A7D0A"
+                        android:angle="270" />
+                    <corners android:radius="12dp" />
+                    <stroke
+                        android:width="2dp"
+                        android:color="#D4AC0D" /> 
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- DEFAULT STATE -->
+    <item>
+        <layer-list>
+            <!-- 3D Bottom Edge (Extrusion) -->
+            <item android:top="6dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="#593E00" /> <!-- Dark Bronze/Brown -->
+                    <corners android:radius="12dp" />
+                </shape>
+            </item>
+            
+            <!-- Button Face -->
+            <item android:bottom="6dp">
+                <shape android:shape="rectangle">
+                    <!-- Rich Gold Gradient -->
+                    <gradient
+                        android:startColor="#F9E79F"
+                        android:centerColor="#F4D03F"
+                        android:endColor="#D4AC0D"
+                        android:angle="270" />
+                    <corners android:radius="12dp" />
+                    <!-- Faint glow border -->
+                    <stroke
+                        android:width="2dp"
+                        android:color="#FEF9E7" /> 
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+</selector>

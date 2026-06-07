@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Camino de Elección</string>
+    <string name="etTitle">Camino de Elección</string>
+    <string name="exit_dialog_title">Salir del Juego</string>
+    <string name="exit_dialog_message">¿Estás seguro de que quieres salir?</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="no_character_title">No se encontró personaje</string>
+    <string name="no_character_message">Aún no has creado un personaje. Por favor, comienza una Nueva Partida para crear uno.</string>
+    <string name="ok">Aceptar</string>
+
+    <string name="load_file_title">Cargar Personaje</string>
+    <string name="delete_confirm_title">Eliminar Personaje</string>
+    <string name="delete_confirm_message">¿Estás seguro de que quieres eliminar este personaje? Esta acción no se puede deshacer.</string>
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="no_saves">No se encontraron personajes guardados.</string>
+
+    <string name="character_creation_title">Crear Personaje</string>
+    <string name="gender_prompt">Seleccionar Género:</string>
+    <string name="male">Masculino</string>
+    <string name="female">Femenino</string>
+    <string name="name_hint">Nombre del Personaje (máx. 20)</string>
+    <string name="create_button">Comenzar Aventura</string>
+    <string name="error_empty_name">Por favor, ingresa un nombre.</string>
+    <string name="class_prompt">Seleccionar Clase:</string>
+    <string name="warrior">Guerrero</string>
+    <string name="mage">Mago</string>
+    <string name="rogue">Pícaro</string>
+    <string name="character_display_format">%1$s (%2$s)</string>
+    <string name="default_player_name">Jugador</string>
+    <string name="level_format">Nv. %1$d</string>
+
+    <string name="attack">Atacar</string>
+    <string name="skills">Habilidades</string>
+    <string name="defend">Defender</string>
+    <string name="item">Objeto</string>
+    <string name="escape">Escapar</string>
+    <string name="enemy_defeated">¡Enemigo Derrotado!</string>
+    <string name="gold_reward_message">¡Encontraste %1$d de oro!</string>
+    <string name="xp_reward_message">¡Ganaste %1$d PX!</string>
+    <string name="level_up_title">¡Subiste de Nivel!</string>
+    <string name="level_up_message">¡Has alcanzado el Nivel %1$d!</string>
+    <string name="escape_success">¡Escapaste con éxito!</string>
+    <string name="escape_failed">¡Error al intentar escapar!</string>
+
+    <string name="tutorial_title">¡Bienvenido a PathOfChoice!</string>
+    <string name="tutorial_intro">Esta es una pantalla de combate por turnos. Aprendamos lo básico.</string>
+    <string name="tutorial_attack">ATACAR: Inflige daño al enemigo. La mayoría de las veces, así es como ganas.</string>
+    <string name="tutorial_defend">DEFENDER: Reduce el daño recibido en un 50% por un turno. ¡Úsalo cuando tengas poca vida!</string>
+    <string name="tutorial_item">OBJETO: Abre tu inventario para usar pociones o mejoras.</string>
+    <string name="tutorial_escape">ESCAPAR: Intenta huir de la pelea. ¡Tiene un 50% de probabilidad de éxito!</string>
+    <string name="tutorial_finish">¡Ahora, derrota a este enemigo para comenzar tu viaje!</string>
+
+    <string name="btn_start">Iniciar</string>
+    <string name="btn_new_game">Nueva Partida</string>
+    <string name="btn_load_file">Cargar Partida</string>
+
+    <string name="karma_good">Parangón</string>
+    <string name="karma_neutral">Vagabundo</string>
+    <string name="karma_bad">Renegado</string>
+
+    <string name="village_title">Aldea de los Comienzos</string>
+    <string name="btn_explore">Explorar (Combate)</string>
+    <string name="btn_shop">Visitar Tienda</string>
+    <string name="btn_home">Descansar en Casa</string>
+    <string name="btn_stats">Atributos del Personaje</string>
+    <string name="stat_points_available">Puntos Disponibles: %1$d</string>
+    <string name="stat_strength">Fuerza: %1$d</string>
+    <string name="stat_magic">Magia: %1$d</string>
+    <string name="stat_vitality">Vitalidad: %1$d</string>
+    <string name="stat_agility">Agilidad: %1$d</string>
+    <string name="upgrade">Subir</string>
+    <string name="welcome_back">¡Bienvenido de nuevo, %1$s!</string>
+
+    <string name="shop_title">Tienda de la Aldea</string>
+    <string name="tab_items">Objetos</string>
+    <string name="tab_armor">Armadura</string>
+    <string name="tab_weapons">Armas</string>
+    <string name="buy">Comprar</string>
+    <string name="gold_format">Oro: %1$d</string>
+    <string name="gold_price_format">%1$d Oro</string>
+    <string name="item_hp_potion">Poción de Vida</string>
+    <string name="item_hp_potion_desc">Restaura salud.</string>
+    <string name="item_mana_potion">Poción de Maná</string>
+    <string name="item_mana_potion_desc">Restaura maná.</string>
+    <string name="item_smoke_bomb">Poción Bomba de Humo</string>
+    <string name="item_smoke_bomb_desc">Garantiza escapar del combate.</string>
+    <string name="item_strength_potion">Poción de Fuerza</string>
+    <string name="item_strength_potion_desc">Aumenta el daño físico.</string>
+    <string name="item_magic_potion">Poción de Magia</string>
+    <string name="item_magic_potion_desc">Aumenta el daño mágico.</string>
+
+    <string name="home_title">Tu Habitación</string>
+    <string name="btn_chest">Abrir Cofre</string>
+    <string name="btn_wardrobe">Abrir Armario</string>
+    <string name="btn_back_village">Volver a la Aldea</string>
+
+    <string name="chest_title">Cofre de Almacenamiento</string>
+    <string name="player_inventory_label">Mi Inventario</string>
+    <string name="chest_inventory_label">Almacén del Cofre</string>
+    <string name="move_to_chest">Guardar</string>
+    <string name="move_to_inventory">Tomar</string>
+
+    <string name="wardrobe_title">Armario</string>
+    <string name="slot_weapon">Arma: %1$s</string>
+    <string name="slot_helmet">Casco: %1$s</string>
+    <string name="slot_chestplate">Pecho: %1$s</string>
+    <string name="slot_pants">Pantalones: %1$s</string>
+    <string name="slot_boots">Botas: %1$s</string>
+    <string name="none_equipped">Vacío</string>
+    <string name="equip">Equipar</string>
+    <string name="unequip">Desequipar</string>
+    <string name="stats_summary">FRZ: %1$d | MAG: %2$d | VIT: %3$d | AGI: %4$d</string>
+    <string name="bar_format">%1$d/%2$d</string>
+
+    <string name="world_map_title">Mapa del Mundo</string>
+    <string name="level_required">Nivel Requerido: %1$d</string>
+    <string name="region_locked">¡Esta región es demasiado peligrosa para ti!</string>
+
+    <!-- Consumables and items details -->
+    <string name="item_hp_potion_1_desc">Restaura 50 PV.</string>
+    <string name="item_mana_potion_1_desc">Restaura 25 de Maná.</string>
+    <string name="item_smoke_bomb_1_desc">Garantiza escapar del combate.</string>
+    <string name="item_strength_potion_1_desc">+5 FUERZA para este combate.</string>
+    <string name="item_magic_potion_1_desc">+5 MAGIA para este combate.</string>
+    <string name="item_hp_potion_2">Poción de Vida Mayor</string>
+    <string name="item_hp_potion_2_desc">Restaura 150 PV.</string>
+    <string name="item_mana_potion_2">Poción de Maná Mayor</string>
+    <string name="item_mana_potion_2_desc">Restaura 75 de Maná.</string>
+    <string name="item_smoke_bomb_2">Bomba de Humo Ninja</string>
+    <string name="item_smoke_bomb_2_desc">Garantiza escapar del combate.</string>
+    <string name="item_strength_potion_2">Poción de Fuerza Mayor</string>
+    <string name="item_strength_potion_2_desc">+15 FUERZA para este combate.</string>
+    <string name="item_magic_potion_2">Poción de Magia Mayor</string>
+    <string name="item_magic_potion_2_desc">+15 MAGIA para este combate.</string>
+
+    <!-- Warrior Equipment -->
+    <string name="item_war_helmet_1">Casco de Hierro</string>
+    <string name="item_war_helmet_1_desc">Protección de hierro sólido.</string>
+    <string name="item_war_chest_1">Coraza de Hierro</string>
+    <string name="item_war_chest_1_desc">Armadura de placas pesada.</string>
+    <string name="item_war_pants_1">Grebas de Hierro</string>
+    <string name="item_war_pants_1_desc">Calzas reforzadas.</string>
+    <string name="item_war_boots_1">Botas de Hierro</string>
+    <string name="item_war_boots_1_desc">Botas de metal resistentes.</string>
+    <string name="item_war_sword_1">Espada de Hierro</string>
+    <string name="item_war_sword_1_desc">Una hoja de acero afilada.</string>
+    <string name="item_war_helmet_2">Gran Casco de Acero</string>
+    <string name="item_war_helmet_2_desc">Aleación de acero más resistente.</string>
+    <string name="item_war_chest_2">Placa de Acero</string>
+    <string name="item_war_chest_2_desc">Placa forjada magistralmente.</string>
+    <string name="item_war_pants_2">Grebas de Acero</string>
+    <string name="item_war_pants_2_desc">Protección pesada para piernas.</string>
+    <string name="item_war_boots_2">Escarpes de Acero</string>
+    <string name="item_war_boots_2_desc">Calzado de metal inquebrantable.</string>
+    <string name="item_war_sword_2">Mandoble de Acero</string>
+    <string name="item_war_sword_2_desc">Una pesada espada de dos manos.</string>
+
+    <!-- Mage Equipment -->
+    <string name="item_mag_hat_1">Sombrero de Mago</string>
+    <string name="item_mag_hat_1_desc">Infundido con energía arcana.</string>
+    <string name="item_mag_robe_1">Túnica de Mago</string>
+    <string name="item_mag_robe_1_desc">Túnica suelta para lanzar hechizos.</string>
+    <string name="item_mag_pants_1">Pantalones de Mago</string>
+    <string name="item_mag_pants_1_desc">Pantalones cómodos de seda.</string>
+    <string name="item_mag_sandals_1">Sandalias Encantadas</string>
+    <string name="item_mag_sandals_1_desc">Ligeras y mágicas.</string>
+    <string name="item_mag_staff_1">Bastón de Aprendiz</string>
+    <string name="item_mag_staff_1_desc">Canaliza el poder mágico.</string>
+    <string name="item_mag_hat_2">Corona de Hechicero</string>
+    <string name="item_mag_hat_2_desc">Enfoca el maná interno.</string>
+    <string name="item_mag_robe_2">Vestidura Mística</string>
+    <string name="item_mag_robe_2_desc">Tejida con maná líquido.</string>
+    <string name="item_mag_pants_2">Kilt Místico</string>
+    <string name="item_mag_pants_2_desc">Protector y arcano.</string>
+    <string name="item_mag_sandals_2">Andadores Astrales</string>
+    <string name="item_mag_sandals_2_desc">Permite caminar entre dimensiones.</string>
+    <string name="item_mag_staff_2">Cetro de Sabio</string>
+    <string name="item_mag_staff_2_desc">Una fuente de poder con punta de cristal.</string>
+
+    <!-- Rogue Equipment -->
+    <string name="item_rog_hood_1">Capucha de Cuero</string>
+    <string name="item_rog_hood_1_desc">Oculto en las sombras.</string>
+    <string name="item_rog_tunic_1">Túnica de Cuero</string>
+    <string name="item_rog_tunic_1_desc">Armadura flexible y silenciosa.</string>
+    <string name="item_rog_leggings_1">Calzas de Cuero</string>
+    <string name="item_rog_leggings_1_desc">Diseñado para movimientos rápidos.</string>
+    <string name="item_rog_boots_1">Botas de Cuero</string>
+    <string name="item_rog_boots_1_desc">Perfectas para el sigilo.</string>
+    <string name="item_rog_daggers_1">Dagas Oxidadas</string>
+    <string name="item_rog_daggers_1_desc">Par de hojas rápidas.</string>
+    <string name="item_rog_hood_2">Máscara de Asesino</string>
+    <string name="item_rog_hood_2_desc">El miedo es tu arma.</string>
+    <string name="item_rog_tunic_2">Armadura de Belladona</string>
+    <string name="item_rog_tunic_2_desc">Bañada en veneno oscuro.</string>
+    <string name="item_rog_leggings_2">Pasos Sombríos</string>
+    <string name="item_rog_leggings_2_desc">Se mueve con el viento.</string>
+    <string name="item_rog_boots_2">Pisadas Silenciosas</string>
+    <string name="item_rog_boots_2_desc">Ni un solo sonido.</string>
+    <string name="item_rog_daggers_2">Dagas de Obsidiana</string>
+    <string name="item_rog_daggers_2_desc">Más afiladas que cualquier metal.</string>
+
+    <!-- Regions -->
+    <string name="region_woods_name">Bosque Susurrante</string>
+    <string name="region_woods_desc">Un bosque denso lleno de criaturas misteriosas.</string>
+    <string name="region_caves_name">Grutas de Cristal</string>
+    <string name="region_caves_desc">Túneles oscuros que brillan con magia peligrosa.</string>
+    <string name="region_desert_name">Arenas Quemadas</string>
+    <string name="region_desert_desc">Un desierto ardiente donde solo los fuertes sobreviven.</string>
+    <string name="region_citadel_name">Ciudadela de las Sombras</string>
+    <string name="region_citadel_desc">El corazón de la oscuridad. Da la vuelta ahora.</string>
+
+    <!-- Enemy Names -->
+    <string name="enemy_forest_wolf">Lobo del Bosque</string>
+    <string name="enemy_angry_bee">Abeja Furiosa</string>
+    <string name="enemy_shadow_bat">Murciélago de las Sombras</string>
+    <string name="enemy_stone_golem">Gólem de Piedra</string>
+    <string name="enemy_cactus_thug">Matón de Cactus</string>
+    <string name="enemy_sand_serpent">Serpiente de Arena</string>
+    <string name="enemy_abyssal_knight">Caballero del Abismo</string>
+    <string name="enemy_abyssal_overlord">Señor Supremo del Abismo</string>
+    <string name="enemy_wraith">Espectro</string>
+    <string name="enemy_training_dummy">Muñeco de Entrenamiento</string>
+
+    <!-- Enemy Skills -->
+    <string name="skill_quick_bite">Mordida Rápida</string>
+    <string name="skill_howl_attack">Aullido de Ataque</string>
+    <string name="skill_sting">Picadura</string>
+    <string name="skill_buzz">Zumbido</string>
+    <string name="skill_life_drain">Drenaje de Vida</string>
+    <string name="skill_sonic_screech">Chillido Sónico</string>
+    <string name="skill_earthquake">Terremoto</string>
+    <string name="skill_rock_throw">Lanzamiento de Roca</string>
+    <string name="skill_venom_spit">Escupitajo de Veneno</string>
+    <string name="skill_sand_wrap">Envoltura de Arena</string>
+    <string name="skill_needle_storm">Tormenta de Agujas</string>
+    <string name="skill_prickly_punch">Puñetazo Espinoso</string>
+    <string name="skill_chaos_blade">Hoja del Caos</string>
+    <string name="skill_soul_crush">Aplastamiento de Alma</string>
+    <string name="skill_ghostly_wail">Lamento Fantasmagórico</string>
+    <string name="skill_ethereal_grasp">Agarre Etéreo</string>
+    <string name="skill_nudge">Empujoncito</string>
+    <string name="skill_wobble">Tambaleo</string>
+
+    <!-- Combat Logs and Prompts -->
+    <string name="combat_inventory_empty">¡Tu inventario está vacío!</string>
+    <string name="combat_inventory_title">Inventario</string>
+    <string name="combat_close">Cerrar</string>
+    <string name="combat_used_hp_potion">¡Usó %1$s! Restauró %2$d PV.</string>
+    <string name="combat_used_mana_potion">¡Usó %1$s! Restauró %2$d PM.</string>
+    <string name="combat_used_strength_potion">¡Usó %1$s! Fuerza aumentada en %2$d para este combate.</string>
+    <string name="combat_used_magic_potion">¡Usó %1$s! Magia aumentada en %2$d para este combate.</string>
+    <string name="combat_used_escape_potion">¡Usó %1$s! ¡Escapaste de la batalla!</string>
+    <string name="combat_item_cannot_use">Este objeto no se puede usar en combate.</string>
+    <string name="combat_skill_cooldown">%1$s (CD: %2$d)</string>
+    <string name="combat_skill_mana_cost">%1$s (%2$d PM)</string>
+    <string name="combat_skill_cooldown_error">¡Habilidad en enfriamiento! Espera %1$d turnos más.</string>
+    <string name="combat_no_mana">¡No tienes suficiente maná!</string>
+    <string name="combat_mana_echo">¡Eco de Maná! No se consumió maná.</string>
+    <string name="combat_enemy_reduced_damage">¡La defensa de %1$s redujo el daño!</string>
+    <string name="combat_player_reduced_damage">¡Tu defensa redujo el daño!</string>
+    <string name="combat_use_skill_damage">¡Usaste %1$s e infligiste %2$d de daño!</string>
+    <string name="combat_use_skill_heal">¡Usaste %1$s y te curaste %2$d PV!</string>
+    <string name="combat_use_skill_defend">¡Usaste %1$s y aumentaste tu defensa!</string>
+    <string name="combat_set_bonus_warrior">¡Bonificación del Conjunto de Guerrero: Defensa Pesada y Poder!</string>
+    <string name="combat_set_bonus_mage">¡Bonificación del Conjunto de Mago: Poder Arcano y Eco de Maná!</string>
+    <string name="combat_set_bonus_rogue">¡Bonificación del Conjunto de Pícaro: Rapidez e Infiltración Maestra!</string>
+    <string name="combat_elite_prefix">[ELITE] %1$s</string>
+    <string name="combat_elite_appeared">¡APARECIÓ UN MONSTRUO ELITE!</string>
+    <string name="combat_wild_appeared">¡Aparece un %1$s salvaje!</string>
+    <string name="combat_enemy_heals">¡%1$s se cura %2$d PV!</string>
+    <string name="combat_player_evasion">¡Evasión! ¡Esquivaste el ataque!</string>
+    <string name="combat_player_take_stance">¡Tomas una postura defensiva!</string>
+    <string name="combat_enemy_attacks">¡%1$s te ataca e inflige %2$d de daño!</string>
+    <string name="combat_enemy_use_skill">¡%1$s usa %2$s e inflige %3$d de daño!</string>
+    <string name="combat_enemy_take_stance">¡%1$s toma una postura defensiva!</string>
+    <string name="combat_player_dealt_damage">¡Infligiste %1$d de daño!</string>
+    <string name="combat_player_defeated">Has sido derrotado...</string>
+
+    <string name="choice_legacy_path_title">Selección del Camino de Legado</string>
+    <string name="choice_legacy_path_desc">Has regresado de tu entrenamiento. Elige el camino que tu personaje ha tomado.</string>
+    <string name="choice_paragon">Parangón (Bueno)</string>
+    <string name="choice_paragon_chosen">Camino del Parangón elegido.</string>
+    <string name="choice_wanderer">Vagabundo (Neutral)</string>
+    <string name="choice_wanderer_chosen">Camino del Vagabundo elegido.</string>
+    <string name="choice_renegade">Renegado (Malo)</string>
+    <string name="choice_renegade_chosen">Camino del Renegado elegido.</string>
+
+    <string name="choice_final_dummy_title">La Elección Final</string>
+    <string name="choice_final_dummy_desc">El Muñeco de Entrenamiento está roto. ¿Qué harás con él?</string>
+    <string name="choice_mercy">Misericordia (Bueno)</string>
+    <string name="choice_mercy_msg">Mostraste misericordia. Ahora eres un Parangón.</string>
+    <string name="choice_ignore">Ignorar (Neutral)</string>
+    <string name="choice_ignore_msg">Seguiste adelante. Sigues siendo un Vagabundo.</string>
+    <string name="choice_destroy">Destruir (Malo)</string>
+    <string name="choice_destroy_msg">No mostraste misericordia. Ahora eres un Renegado.</string>
+
+    <!-- Character Creation, Load, and Stats -->
+    <string name="cc_error_select_gender">Por favor selecciona un género</string>
+    <string name="cc_msg_created">Personaje Creado: %1$s el %2$s</string>
+    <string name="lf_loaded">Cargado: %1$s</string>
+    <string name="lf_deleted">Eliminado: %1$s</string>
+    <string name="label_weapon">ARMA</string>
+    <string name="label_helmet">CASCO</string>
+    <string name="label_chestplate">PECHO</string>
+    <string name="label_pants">PANTALONES</string>
+    <string name="label_boots">BOTAS</string>
+    <string name="wardrobe_weapons">Armas Disponibles</string>
+    <string name="wardrobe_helmets">Cascos Disponibles</string>
+    <string name="wardrobe_chestplates">Corazas Disponibles</string>
+    <string name="wardrobe_pants">Pantalones Disponibles</string>
+    <string name="wardrobe_boots">Botas Disponibles</string>
+    <string name="no_gear_warning">No hay equipo disponible en el inventario.</string>
+    <string name="wardrobe_all_gear">Equipo Disponible</string>
+    <string name="wardrobe_equipped_msg">Equipado %1$s</string>
+    <string name="wardrobe_unequipped_msg">Objeto desequipado</string>
+    <string name="wardrobe_no_bonuses">Sin bonificaciones</string>
+    <string name="shop_bought_msg">¡Compraste %1$s!</string>
+    <string name="shop_no_gold">¡No tienes suficiente oro!</string>
+    <string name="stats_str">FRZ</string>
+    <string name="stats_mag">MAG</string>
+    <string name="stats_vit">VIT</string>
+    <string name="stats_agi">AGI</string>
+    <string name="stats_level_title">Nivel %1$d</string>
+
+    <!-- World Map -->
+    <string name="world_map_locked_text">BLOQUEADO (NV. %1$d)</string>
+    <string name="world_map_enter">ENTRAR</string>
+    <string name="enemies_encountered">ENEMIGOS ENCONTRADOS</string>
+    <string name="close_dialog">Cerrar diálogo</string>
+
+    <!-- Dev Menu -->
+    <string name="dev_menu_lvl_100">Establecer Nivel en 100</string>
+    <string name="dev_menu_lvl_20">Establecer Nivel en 20</string>
+    <string name="dev_menu_add_gold">Añadir 5000 de Oro</string>
+    <string name="dev_menu_paragon">Establecer Karma: Parangón (+100)</string>
+    <string name="dev_menu_renegade">Establecer Karma: Renegado (-100)</string>
+    <string name="dev_menu_reset_tut">Reiniciar Estado del Tutorial</string>
+    <string name="dev_menu_title">Menú de Trucos de Desarrollador</string>
+    <string name="dev_menu_apply_success">¡Truco aplicado con éxito!</string>
+    <string name="dev_menu_tut_reset_success">¡Tutorial Reiniciado!</string>
+
+    <string name="class_only_format"> (Solo %1$s)</string>
+
+    <!-- Login Strings -->
+    <string name="login_welcome">Bienvenido Héroe</string>
+    <string name="login_email">Correo electrónico</string>
+    <string name="login_password">Contraseña</string>
+    <string name="login_btn">Ingresar / Registrarse</string>
+    <string name="login_error_invalid">Correo o contraseña inválidos.</string>
+    <string name="login_success">¡Bienvenido de nuevo!</string>
+    <string name="login_google_error">Error en el inicio de sesión con Google.</string>
+
+    <!-- Class Descriptions -->
+    <string name="class_desc_warrior">Un maestro del combate cuerpo a cuerpo con mucha salud.</string>
+    <string name="class_desc_mage">Un poderoso lanzador de conjuros con alta magia.</string>
+    <string name="class_desc_rogue">Un luchador veloz con alta agilidad.</string>
+
+    <!-- Class Skills -->
+    <string name="skill_power_strike">Golpe de Poder</string>
+    <string name="skill_power_strike_desc">Un golpe pesado con tu arma.</string>
+    <string name="skill_shield_bash">Golpe de Escudo</string>
+    <string name="skill_shield_bash_desc">Golpea al enemigo con tu escudo.</string>
+    <string name="skill_fireball">Bola de Fuego</string>
+    <string name="skill_fireball_desc">Dispara una bola de fuego.</string>
+    <string name="skill_lesser_heal">Curación Menor</string>
+    <string name="skill_lesser_heal_desc">Recupera algo de salud usando magia.</string>
+    <string name="skill_backstab">Puñalada por la Espalda</string>
+    <string name="skill_backstab_desc">Un ataque rápido a un punto débil.</string>
+    <string name="skill_quick_shot">Tiro Rápido</string>
+    <string name="skill_quick_shot_desc">Ataque rápido que usa agilidad.</string>
+
+    <!-- Combat/Login Extras -->
+    <string name="combat_double_hit">¡Golpe Doble! ¡Atacas dos veces!</string>
+    <string name="login_google_config_error">El inicio de sesión de Google no está configurado correctamente en Firebase.</string>
+    <string name="combat_citadel_fate_title">El Destino de la Ciudadela</string>
+    <string name="combat_citadel_fate_desc">El Señor Supremo del Abismo ha caído. El núcleo oscuro de la Ciudadela yace expuesto. ¿Cuál es tu elección final?</string>
+    <string name="combat_purify_core">Purificar Núcleo</string>
+    <string name="combat_abandon_core">Abandonar Núcleo</string>
+    <string name="combat_claim_core">Reclamar Núcleo</string>
+    <string name="combat_victory_concluded">¡Victoria Concluida!</string>
+    <string name="combat_victory_summary">%1$s\n\nRecompensas obtenidas: +%2$d Oro, +%3$d PX\nNivel Final: %4$d</string>
+    <string name="world_map_confront_boss">Enfrentar Jefe</string>
+    <string name="world_map_boss_req_lvl">Requiere Nivel %1$d</string>
+    <string name="world_map_boss_req_quest">Requiere Misión Completada</string>
+    <string name="world_map_boss_req_gear">Requiere Conjunto de Equipo Tier 2 Completo</string>
+    <string name="world_map_boss_locked">Jefe Bloqueado</string>
+    <string name="world_map_boss_defeated">Jefe Derrotado</string>
+    <string name="quest_completed_title">¡Misión Completada!</string>
+    <string name="quest_rewards_summary">Recompensas: %1$d Oro | %2$d PX</string>
+    <string name="quest_gear_up_completed_msg">¡Completaste: Equípate!\nRecompensas: +%1$d Oro, +%2$d PX</string>
+    <string name="quest_congratulations">¡Felicitaciones!</string>
+    <string name="quest_all_completed">¡Has completado todas las misiones de la historia!</string>
+    <string name="village_congrats_message">¡Gracias por jugar Camino de Elección!\n\nHas completado la historia actual. ¡Mantente atento a futuras actualizaciones de contenido!</string>
+    <string name="village_end_paragon_1">¡Bienvenido de nuevo, Salvador del Reino! La oscura sombra de la Ciudadela ha desaparecido, reemplazada por una luz radiante.</string>
+    <string name="village_end_paragon_2">Tu noble elección de purificar el núcleo será recordada por generaciones. La paz finalmente ha regresado a nuestra tierra.</string>
+    <string name="village_end_generic_last">¡Has terminado el contenido actual de este juego. ¡Espero que lo hayas disfrutado!</string>
+    <string name="village_end_renegade_1">Tú... has regresado. Sentimos un temblor sacudir la tierra desde la Ciudadela.</string>
+    <string name="village_end_renegade_2">El poder abismal no se desvaneció... simplemente cambió de manos. Oramos para que tu reinado oscuro traiga orden, no ruina...</string>
+    <string name="village_end_wanderer_1">Has regresado. La Ciudadela yace en silencio y abandonada ahora.</string>
+    <string name="village_end_wanderer_2">Dejar el núcleo intacto fue un camino pragmático. La amenaza ha desaparecido y el futuro sigue siendo nuestro para darle forma.</string>
+    <string name="dialogue_elder">Anciano de la Aldea</string>
+    <string name="dialogue_placeholder">El camino de la elección comienza aquí...</string>
+    <string name="quest_first_steps_title">Primeros Pasos</string>
+    <string name="quest_first_steps_desc">Demuestra tu fuerza en la Sala de Entrenamiento.</string>
+    <string name="quest_objectives_checklist">Lista de Objetivos:</string>
+    <string name="quest_side_quest_label">Misión Secundaria</string>
+    <string name="quest_none">Ninguno</string>
+    <string name="combat_decision_title">Una Decisión Crítica</string>
+    <string name="combat_dummy_broken_desc">El Muñeco de Entrenamiento yace roto. ¿Qué harás con él?</string>
+    <string name="combat_show_mercy">Mostrar Misericordia</string>
+    <string name="combat_walk_away">Alejarse</string>
+    <string name="combat_destroy">Destruir</string>
+    <string name="combat_finish_game">Finalizar Juego</string>
+    <string name="combat_purify_msg">¡Purificaste el Núcleo, devolviendo la luz eterna al reino! (+50 Karma)</string>
+    <string name="combat_abandon_msg">Te alejaste, dejando que la Ciudadela se pudra en el olvido. (0 Karma)</string>
+    <string name="combat_claim_msg">¡Reclamaste el poder oscuro del Núcleo, ascendiendo como el nuevo Señor de la Ciudadela! (-50 Karma)</string>
+    <string name="instructor">Instructor</string>
+    <string name="tutorial_intro_dialogue">¡Bienvenido al combate! Te guiaré a través de tus primeros pasos. Derrota al Muñeco de Entrenamiento para proceder.</string>
+    <string name="tutorial_attack_dialogue">Usa el botón [Atacar] para infligir daño físico basado en tu estadística de Fuerza.</string>
+    <string name="tutorial_skills_dialogue">Usa el botón [Habilidades] para lanzar capacidades específicas de clase. Estas requieren Maná.</string>
+    <string name="tutorial_defend_dialogue">El botón [Defender] reduce el daño que recibes del próximo golpe del enemigo.</string>
+    <string name="tutorial_item_dialogue">Puedes usar [Objeto] para beber pociones, y [Escapar] para huir de batallas estándar.</string>
+    <string name="tutorial_finish_dialogue">¡Ahora, muéstrame lo que puedes hacer! ¡Derrota a este muñeco de entrenamiento!</string>
+    <string name="combat_final_victory_line1">Ugh... ¿Derrotado? ¿Por un mortal? Esto no puede ser...</string>
+    <string name="combat_final_victory_line2">Se acabó, Caballero Oscuro. Tu control oscuro sobre este mundo termina hoy.</string>
+    <string name="combat_final_victory_line3">Hahaha... ¿Crees que has ganado? El Núcleo Abismal es inestable... Reclama su poder, o purifícalo. Elige tu destino...</string>
+    <string name="buff_paragon_name">PARANGÓN</string>
+    <string name="buff_paragon_desc">Mejora de Parangón: +10% PV, +10% Resistencia al Daño, -5% Daño Infligido</string>
+    <string name="buff_paragon_tier2_desc">Mejora de Parangón (T2): +15% PV, +15% Resistencia al Daño, -10% Daño Infligido</string>
+    <string name="buff_renegade_name">RENEGADO</string>
+    <string name="buff_renegade_desc">Mejora de Renegado: +10% Daño Infligido, +10% Probabilidad de Golpe Doble, +5% Daño Recibido</string>
+    <string name="buff_renegade_tier2_desc">Mejora de Renegado (T2): +15% Daño Infligido, +15% Probabilidad de Golpe Doble, +10% Daño Recibido</string>
+    <string name="buff_war_set_name">CONJUNTO GUERRERO</string>
+    <string name="buff_war_set_desc">Bono de Conjunto Guerrero: +%1$d Fuerza, daño reducido al defender</string>
+    <string name="buff_mage_set_name">CONJUNTO MAGO</string>
+    <string name="buff_mage_set_desc">Bono de Conjunto Mago: +%1$d Magia, +%2$d%% de probabilidad de lanzar hechizos gratis</string>
+    <string name="buff_rogue_set_name">CONJUNTO PÍCARO</string>
+    <string name="buff_rogue_set_desc">Bono de Conjunto Pícaro: +%1$d Agilidad, +%2$d%% de evasión, +%3$d%% de probabilidad de escape</string>
+    <string name="quest_accept_btn">Aceptar misión</string>
+    <string name="quest_active_label">Misiones activas</string>
+    <string name="quest_completed_label">Misiones completadas</string>
+    <string name="quest_completed_toast">¡Misión completada: %1$s!</string>
+    <string name="quest_desc_boss">Enfréntate a la mente maestra final en las profundidades de la Ciudadela Oscura.</string>
+    <string name="quest_desc_cave">En lo profundo de las Cuevas de Cristal, antiguos constructos de piedra se han despertado.</string>
+    <string name="quest_desc_citadel">¡Las puertas de la Ciudadela Oscura han sido vulneradas! Erradica al ejército oscuro antes de enfrentarte al Señor Abisal.</string>
+    <string name="quest_desc_desert">Serpientes viciosas y forajidos controlan las Arenas Abrasadoras. Pon fin a su amenaza.</string>
+    <string name="quest_desc_gear_up">Tu equipo inicial no durará mucho. Compra el conjunto completo de armadura de Nivel 1 y el arma de tu clase en la tienda.</string>
+    <string name="quest_desc_tutorial">Demuestra tu fuerza en la Sala de Entrenamiento.</string>
+    <string name="quest_desc_woods">Los monstruos campan a sus anchas en los Bosques Susurrantes. Limpia la zona de todas las bestias del bosque.</string>
+    <string name="quest_log_btn">Registro de misiones</string>
+    <string name="quest_log_title">Registro de misiones</string>
+    <string name="quest_no_active">No tienes misiones activas. ¡Acepta la siguiente misión abajo!</string>
+    <string name="quest_obj_boss">Derrota al jefe final Señor Supremo del Abismo en las profundidades de la Ciudadela.</string>
+    <string name="quest_obj_cave">Derrota a todos los enemigos de la Cueva (Murciélago de Sombra, Golem de Piedra y Elites).</string>
+    <string name="quest_obj_citadel">Derrota a todos los enemigos de la Ciudadela (Caballero Abisal, Espectro y Elites).</string>
+    <string name="quest_obj_desert">Derrota a todos los enemigos del Desierto (Serpiente de Arena, Matón del Desierto y Elites).</string>
+    <string name="quest_obj_gear_up">Consigue un conjunto completo de Nivel 1 para tu clase (Casco, Pechera, Pantalón, Botas, Arma).</string>
+    <string name="quest_obj_progress_format">Derrotado: %1$s</string>
+    <string name="quest_obj_tutorial">Derrota al Muñeco de Entrenamiento.</string>
+    <string name="quest_obj_woods">Derrota a todos los enemigos del Bosque (Lobo del Bosque, Abeja Furiosa y Elites).</string>
+    <string name="quest_reward_label">Recompensas:</string>
+    <string name="quest_title_boss">El Señor Abisal</string>
+    <string name="quest_title_cave">Abismo Brillante</string>
+    <string name="quest_title_citadel">Secuaces de la Ciudadela</string>
+    <string name="quest_title_desert">Patrulla de las Arenas Abrasadoras</string>
+    <string name="quest_title_gear_up">¡Equípate!</string>
+    <string name="quest_title_tutorial">Primeros Pasos</string>
+    <string name="quest_title_woods">Limpieza del Bosque Susurrante</string>
+    <string name="quest_unlocked_toast">¡Nueva misión desbloqueada: %1$s!</string>
+    <string name="quest_awesome_btn">Genial</string>
+    <string name="loading">CARGANDO...</string>
+</resources>

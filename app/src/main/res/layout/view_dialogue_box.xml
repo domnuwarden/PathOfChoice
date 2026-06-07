@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Dialogue Box Container -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvDialogueBox"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        app:cardCornerRadius="8dp"
+        app:cardElevation="6dp"
+        app:cardBackgroundColor="@android:color/transparent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_dialogue_border"
+            android:padding="12dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- Speaker Avatar -->
+                <ImageView
+                    android:id="@+id/ivDialogueAvatar"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:layout_marginEnd="16dp"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/char_knight_m" />
+
+                <!-- Text Scroll Area -->
+                <TextView
+                    android:id="@+id/tvDialogueText"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="4dp"
+                    android:fontFamily="serif"
+                    android:text="@string/dialogue_placeholder" />
+
+            </LinearLayout>
+        </FrameLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Name Plate (Overlaps the top-left margin of the card) -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cvDialogueNamePlate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="4dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="@color/title_gold"
+        android:layout_marginStart="24dp"
+        app:layout_constraintTop_toTopOf="@id/cvDialogueBox"
+        app:layout_constraintBottom_toTopOf="@id/cvDialogueBox"
+        app:layout_constraintStart_toStartOf="@id/cvDialogueBox">
+
+        <TextView
+            android:id="@+id/tvDialogueSpeakerName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:textColor="@color/menu_background"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:text="@string/dialogue_elder" />
+    </androidx.cardview.widget.CardView>
+
+    <!-- Next / Advance Bouncing Arrow -->
+    <ImageView
+        android:id="@+id/ivNextIndicator"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:src="@android:drawable/ic_media_play"
+        android:rotation="90"
+        app:tint="@color/title_gold"
+        app:layout_constraintBottom_toBottomOf="@id/cvDialogueBox"
+        app:layout_constraintEnd_toEndOf="@id/cvDialogueBox" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

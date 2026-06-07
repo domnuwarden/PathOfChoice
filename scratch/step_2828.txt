@@ -1,0 +1,64 @@
+Aquí tienes la explicación completa y guiada para la sección **"1. Identificación de Usuario (Autenticación)"** redactada de manera profesional y detallada, lista para que la copies y pegues directamente en tu documento PDF final:
+
+---
+
+# 1. Identificación de Usuario (Autenticación)
+
+El acceso a *Path of Choice* está protegido mediante una pantalla de inicio de sesión obligatoria gestionada a través de **Firebase Authentication**. Esta integración garantiza la seguridad del perfil de cada jugador, permitiendo vincular de forma exclusiva sus personajes y progresos guardados en el backend (Firestore) a su identificador de usuario (`UID`).
+
+---
+
+## 📸 Guía Visual del Funcionamiento (Pantallas a capturar)
+
+1. **Pantalla de Inicio de Sesión (`LoginActivity`)**: Al iniciar la aplicación, se presenta un formulario con un diseño medieval consistente con la estética del juego. Dispone de campos de entrada para el correo electrónico y la contraseña, además de dos vías de acceso:
+   * Botón de acceso clásico con credenciales de correo.
+   * Botón de acceso rápido mediante **Google Sign-In**.
+2. **Acceso y Registro Transparente**: Al introducir datos nuevos y pulsar en el botón de acceso, se muestra un indicador de carga (`ProgressBar`) mientras el backend valida o crea el perfil en la nube.
+
+---
+
+## 🛠️ Explicación Técnica y Lógica de Código
+
+El flujo de autenticación está diseñado de manera inteligente para simplificar la experiencia de usuario, utilizando una **lógica unificada de inicio de sesión y registro automático** y soporte para **credenciales OAuth de Google**.
+
+### A. Autenticación Clásica y Registro Automático (Email/Password)
+En lugar de forzar al usuario a pasar por una pantalla de registro separada, el método `handleEmailLogin()` unifica ambos procesos en un único flujo asíncrono para agilizar el acceso.
+
+* **Ubicación en el código**: `LoginActivity.kt` (Líneas 73–99).
+* **Flujo lógico**:
+  1. Primero, se realiza una validación de campos vacíos. Si el cor
+<truncated 1802 bytes>
+orar la experiencia de usuario (`UX`), el juego implementa la identificación social de Google, permitiendo acceder con un solo toque utilizando las cuentas del dispositivo.
+
+* **Ubicación en el código**: `LoginActivity.kt` (Líneas 101–125).
+* **Flujo lógico**:
+  1. El método `handleGoogleSignIn()` solicita un Token de identificación OAuth usando la configuración del cliente web de Firebase.
+  2. Lanza el selector oficial de cuentas de Google mediante un launcher registrado para resultados de actividad (`googleSignInLauncher`).
+  3. Al seleccionar la cuenta, se obtienen las credenciales de Google y se asocian de forma segura con Firebase mediante `auth.signInWithCredential(credential)`.
+
+```kotlin
+// Captura de Código: Lanzamiento del Flujo de Google Sign-In
+private fun handleGoogleSignIn() {
+    val clientIdResId = resources.getIdentifier("default_web_client_id", "string", packageName)
+    if (clientIdResId == 0) {
+        Toast.makeText(this, R.string.login_google_config_error, Toast.LENGTH_LONG).show()
+        return
+    }
+
+    val gso = GoogleSignInOptions.Builder(GoogleSignInOptions.DEFAULT_SIGN_IN)
+        .requestIdToken(getString(clientIdResId))
+        .requestEmail()
+        .build()
+
+    val googleSignInClient = GoogleSignIn.getClient(this, gso)
+    googleSignInLauncher.launch(googleSignInClient.signInIntent)
+}
+```
+
+---
+
+## 🎯 Validación del Criterio: Manejo de Errores y Seguridad
+
+El sistema de autenticación está blindado contra fallos de red o de configuración:
+1. **Validaciones en Cliente**: Controla que los formatos de correo y contraseña no se envíen vacíos a los servidores de Firebase, previniendo peticiones innecesarias.
+2. **Control de Errores del Servidor**: Si hay un fallo de red o las credenciales no son válidas, se captura la excepción a través del `.addOnFailureListener`, ocultando el círculo de carga y notificando al jugador mediante un mensaje flotante amigable (`Toast`) sin interrumpir la ejecución ni provocar bloqueos o congelamientos de la pantalla (*crashes*).

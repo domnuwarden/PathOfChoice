@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_stats"
+    android:padding="16dp"
+    tools:context=".ui.StatsActivity">
+
+    <!-- Extruded 3D Title Header -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/tvStatsTitleGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- Shadow -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_stats"
+            android:textColor="@color/black_shadow"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:scaleX="0.95"
+            android:scaleY="0.95"
+            android:translationY="4dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Extrusion -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_stats"
+            android:textColor="@color/crimson_shadow"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:scaleX="0.98"
+            android:scaleY="0.98"
+            android:translationY="2dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Main text -->
+        <TextView
+            android:id="@+id/tvStatsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_stats"
+            android:textColor="@color/title_gold"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:shadowColor="@color/crimson_shadow"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="4"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Stats Container Panel (Centered, overlaying the parchment scroll) -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clStatsContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="24dp"
+        android:paddingVertical="16dp"
+        android:background="@drawable/bg_panel_parchment"
+        app:layout_constraintTop_toBottomOf="@id/tvStatsTitleGroup"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Player Level, Gold, and XP Summary Bar -->
+        <LinearLayout
+            android:id="@+id/llPlayerSummaryBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Level -->
+            <TextView
+                android:id="@+id/tvPlayerLevel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="Level 1" />
+
+            <!-- Divider -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  |  "
+                android:textColor="@color/gray_text"
+                android:textSize="14sp" />
+
+            <!-- Gold Icon + Text -->
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_gold_coin"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:id="@+id/tvPlayerGold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:textColor="@color/title_gold"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="100" />
+
+            <!-- Divider -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  |  "
+                android:textColor="@color/gray_text"
+                android:textSize="14sp" />
+
+            <!-- XP Icon + Text -->
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:src="@drawable/ic_xp_star"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:id="@+id/tvPlayerXp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:textColor="@color/karma_paragon"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                tools:text="75/100" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvAvailablePoints"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/title_gold"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginTop="6dp"
+            app:layout_constraintTop_toBottomOf="@id/llPlayerSummaryBar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Available Points: 5" />
+
+        <TableLayout
+            android:id="@+id/tlStats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:layout_constraintTop_toBottomOf="@id/tvAvailablePoints"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- Strength Row -->
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/tvStatStr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    tools:text="Strength: 10" />
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnUpgradeStr"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="24dp"
+                    android:background="@drawable/button_background"
+                    android:text="@string/upgrade"
+                    android:textColor="@color/text_button_brown"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:minHeight="0dp"
+                    android:paddingHorizontal="14dp" />
+            </TableRow>
+
+            <!-- Magic Row -->
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/tvStatMag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    tools:text="Magic: 10" />
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnUpgradeMag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="24dp"
+                    android:background="@drawable/button_background"
+                    android:text="@string/upgrade"
+                    android:textColor="@color/text_button_brown"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:minHeight="0dp"
+                    android:paddingHorizontal="14dp" />
+            </TableRow>
+
+            <!-- Vitality Row -->
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/tvStatVit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    tools:text="Vitality: 10" />
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnUpgradeVit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="24dp"
+                    android:background="@drawable/button_background"
+                    android:text="@string/upgrade"
+                    android:textColor="@color/text_button_brown"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:minHeight="0dp"
+                    android:paddingHorizontal="14dp" />
+            </TableRow>
+
+            <!-- Agility Row -->
+            <TableRow android:padding="4dp">
+                <TextView
+                    android:id="@+id/tvStatAgi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:textColor="@color/white"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    tools:text="Agility: 10" />
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnUpgradeAgi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="32dp"
+                    android:layout_marginStart="24dp"
+                    android:background="@drawable/button_background"
+                    android:text="@string/upgrade"
+                    android:textColor="@color/text_button_brown"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:minHeight="0dp"
+                    android:paddingHorizontal="14dp" />
+            </TableRow>
+
+        </TableLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

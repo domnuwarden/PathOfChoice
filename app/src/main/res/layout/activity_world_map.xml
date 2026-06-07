@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_world_map"
+    tools:context=".ui.WorldMapActivity">
+
+    <!-- Quest Log Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnQuestLog"
+        android:layout_width="110dp"
+        android:layout_height="36dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:text="@string/quest_log_btn"
+        android:background="@drawable/bg_quest_log_btn"
+        android:textColor="#593E00"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Guidelines to divide screen into 4 quadrants -->
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_vertical_50"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.5" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guide_horizontal_50"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.5" />
+
+    <!-- Invisible Hitboxes for the 4 Quadrants -->
+    <!-- 1. Whispering Woods Hitbox (Top-Left) -->
+    <View
+        android:id="@+id/viewWoodsHitbox"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="?attr/selectableItemBackground"
+        app:layout_constraintBottom_toTopOf="@id/guide_horizontal_50"
+        app:layout_constraintEnd_toStartOf="@id/guide_vertical_50"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- 2. Scorched Sands Hitbox (Top-Right) -->
+    <View
+        android:id="@+id/viewDesertHitbox"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="?attr/selectableItemBackground"
+        app:layout_constraintBottom_toTopOf="@id/guide_horizontal_50"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guide_vertical_50"
+        app:layout_constraintTop_toTopOf="parent"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- 3. Crystal Caves Hitbox (Bottom-Left) -->
+    <View
+        android:id="@+id/viewCavesHitbox"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="?attr/selectableItemBackground"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/guide_vertical_50"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/guide_horizontal_50"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- 4. Shadow Citadel Hitbox (Bottom-Right) -->
+    <View
+        android:id="@+id/viewCitadelHitbox"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="?attr/selectableItemBackground"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/guide_vertical_50"
+        app:layout_constraintTop_toBottomOf="@id/guide_horizontal_50"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Full-screen overlay for Region Details Dialog -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/overlayRegionDialog"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#99000000"
+        android:visibility="gone"
+        android:clickable="true"
+        android:focusable="true">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="320dp"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="12dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/badge_parchment"
+                android:padding="20dp">
+
+                <!-- Close Button -->
+                <ImageButton
+                    android:id="@+id/btnDialogClose"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@android:drawable/ic_menu_close_clear_cancel"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    android:contentDescription="@string/close_dialog" />
+
+                <!-- Level Requirement -->
+                <TextView
+                    android:id="@+id/tvDialogRegionLvl"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Required Level: 1"
+                    android:textColor="@color/text_label"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <!-- Description -->
+                <TextView
+                    android:id="@+id/tvDialogRegionDesc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:gravity="center"
+                    android:text="A dense forest filled with mysterious creatures."
+                    android:textColor="@color/text_radio"
+                    android:textSize="14sp"
+                    app:layout_constraintTop_toBottomOf="@id/tvDialogRegionLvl" />
+
+                <!-- Enemies Header -->
+                <TextView
+                    android:id="@+id/tvDialogEnemiesHeader"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:gravity="center"
+                    android:text="@string/enemies_encountered"
+                    android:textColor="@color/crimson_primary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    app:layout_constraintTop_toBottomOf="@id/tvDialogRegionDesc" />
+
+                <!-- Enemies List -->
+                <TextView
+                    android:id="@+id/tvDialogEnemiesList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center"
+                    android:text="Forest Wolf, Angry Bee"
+                    android:textColor="@color/gray_text"
+                    android:textSize="13sp"
+                    android:textStyle="italic"
+                    app:layout_constraintTop_toBottomOf="@id/tvDialogEnemiesHeader" />
+
+                <!-- Buttons Container -->
+                <LinearLayout
+                    android:id="@+id/llDialogButtons"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_marginTop="20dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvDialogEnemiesList">
+
+                    <!-- Enter Button -->
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btnDialogEnter"
+                        android:layout_width="160dp"
+                        android:layout_height="48dp"
+                        android:background="@drawable/button_background"
+                        android:text="@string/world_map_enter"
+                        android:textColor="@color/text_button_brown"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <!-- Boss Button (Citadel only) -->
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btnDialogBoss"
+                        android:layout_width="160dp"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/button_background"
+                        android:backgroundTint="@color/crimson_primary"
+                        android:text="@string/world_map_confront_boss"
+                        android:textColor="@color/white"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:visibility="gone" />
+                </LinearLayout>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <include
+        android:id="@+id/layoutDialogue"
+        layout="@layout/view_dialogue_box"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

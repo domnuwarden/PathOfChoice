@@ -1,0 +1,15 @@
+Line 558:         val isElite = !isTutorialMode && !isBossFight && Math.random() < 0.15
+Line 561:         val eliteStatMultiplier = if (isElite) 2.0 else 1.0
+Line 562:         val eliteRewardMultiplier = if (isElite) 3.0 else 1.0
+Line 564:         val finalStatMultiplier = levelMultiplier * eliteStatMultiplier
+Line 565:         val finalRewardMultiplier = levelMultiplier * eliteRewardMultiplier
+Line 568:             name = if (isElite) getString(R.string.combat_elite_prefix, enemy.name) else enemy.name,
+Line 571:             attackDamage = (enemy.attackDamage * (if (isElite) 1.5 else levelMultiplier)).toInt(),
+Line 572:             skill1Damage = (enemy.skill1Damage * (if (isElite) 1.5 else levelMultiplier)).toInt(),
+Line 573:             skill2Damage = (enemy.skill2Damage * (if (isElite) 1.5 else levelMultiplier)).toInt(),
+Line 577:             isElite = isElite
+Line 590:         val eliteResId = if (scaledEnemy.isElite) {
+Line 591:             resources.getIdentifier("${resName}_elite", "drawable", packageName)
+Line 593:         val finalImageResId = if (eliteResId != 0) eliteResId else scaledEnemy.imageResId
+Line 615:         if (isElite) {
+Line 616:             Toast.makeText(this, R.string.combat_elite_appeared, Toast.LENGTH_LONG).show()

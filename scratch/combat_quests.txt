@@ -1,0 +1,44 @@
+Line 7: import android.widget.ProgressBar
+Line 25: import com.example.pathofchoice.data.QuestRegistry
+Line 26: import com.example.pathofchoice.util.QuestDialogHelper
+Line 52:     private lateinit var pbEnemyHealth: ProgressBar
+Line 67:     private lateinit var pbPlayerHealth: ProgressBar
+Line 69:     private lateinit var pbPlayerMana: ProgressBar
+Line 216:         pbEnemyHealth.progress = currentEnemyHp
+Line 220:         pbPlayerHealth.progress = currentPlayerHp
+Line 224:         pbPlayerMana.progress = currentPlayerMana
+Line 428:             handleVictory()
+Line 683:     private fun handleVictory() {
+Line 685:             showFinalBossVictoryDialogue()
+Line 699:             val activeQuest = updatedPlayer.activeQuestId?.let { id -> QuestRegistry.getQuestById(this, id) }
+Line 700:             if (activeQuest != null) {
+Line 702:                 if (activeQuest.targetEnemies.contains(enemyName) && !updatedPlayer.activeQuestProgress.contains(enemyName)) {
+Line 703:                     val newProgress = updatedPlayer.activeQuestProgress.toMutableList().apply { add(enemyName) }
+Line 704:                     updatedPlayer = updatedPlayer.copy(activeQuestProgress = newProgress)
+Line 706:                     if (newProgress.containsAll(activeQuest.targetEnemies)) {
+Line 707:                         val newCompleted = updatedPlayer.completedQuests.toMutableList().apply { add(activeQuest.id) }
+Line 709:                             activeQuestId = null,
+Line 710:                             activeQuestProgress = emptyList(),
+Line 711:                             completedQuests = newCompleted,
+Line 712:                             gold = updatedPlayer.gold + activeQuest.rewardGold,
+Line 713:                             xp = updatedPlayer.xp + activeQuest.rewardXp
+Line 715:                         Toast.makeText(this, getString(R.string.quest_completed_toast, activeQuest.title), Toast.LENGTH_LONG).show()
+Line 798:     private fun showFinalBossVictoryDialogue() {
+Line 806:             DialogueLine(getString(R.string.enemy_abyssal_knight), getString(R.string.combat_final_victory_line1), R.drawable.enemy_abyssal_knight),
+Line 807:             DialogueLine(playerName, getString(R.string.combat_final_victory_line2), getPlayerIdleSpriteRes()),
+Line 808:             DialogueLine(getString(R.string.enemy_abyssal_knight), getString(R.string.combat_final_victory_line3), R.drawable.enemy_abyssal_knight)
+Line 854:             val newCompleted = it.completedQuests.toMutableList().apply {
+Line 855:                 if (!contains("quest_citadel_boss")) add("quest_citadel_boss")
+Line 889:                 completedQuests = newCompleted,
+Line 890:                 activeQuestId = null,
+Line 891:                 activeQuestProgress = emptyList()
+Line 896:                 .setTitle(R.string.combat_victory_concluded)
+Line 897:                 .setMessage(getString(R.string.combat_victory_summary, choiceMessage, goldWon, xpWon, newLevel))
+Line 938:                 val newCompleted = it.completedQuests.toMutableList().apply {
+Line 939:                     if (!contains("quest_tutorial")) add("quest_tutorial")
+Line 944:                     completedQuests = newCompleted,
+Line 945:                     activeQuestId = null,
+Line 958:         saveRepo.setTutorialCompleted(playerCharacterId, completed = true)
+Line 1008:                 handleVictory()
+Line 1184:     private fun animatePlayerAttack(onComplete: () -> Unit) {
+Line 1196:                         onComplete()
